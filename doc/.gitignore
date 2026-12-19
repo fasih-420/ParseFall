@@ -1,0 +1,6 @@
+node-v26.*
+*.tar.xz
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
