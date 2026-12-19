@@ -1,20 +1,3 @@
-I see the exact issue in your screenshot:
-
-Look inside the grey box:
-- It has the words `bash` and `text` as plain text.
-- That happened because the triple backticks (```` ```bash ```` / ```` ```text ````) got stripped or missed when pasting. Without the closing ```` ``` ````, the very first code block (`curl -O ...`) never closed—so **GitHub swallowed the entire rest of your README into one giant code box**.
-
-### Fix (copy-safe version below)
-
-This version uses `~~~` instead of triple backticks and has **no `bash`/`text` labels**, so it cannot swallow the rest of the file.
-
-**Steps:**
-1. On GitHub, click the pencil icon to edit `README.md`.
-2. Press `Ctrl+A` then `Delete` to wipe everything.
-3. Copy **everything** from the code box below (starting at `# ParseFall`) and paste it in.
-4. Click the **Preview** tab before committing—you should see proper headings, separate small grey command boxes, and a table.
-
-```text
 # ParseFall
 
 A proof-of-concept for **CVE-2026-143945** — the Node.js V8 JSON parser bug
@@ -258,4 +241,3 @@ Computer Misuse Act, Pakistan PECA 2016, and equivalents elsewhere.
 The authors take no responsibility for misuse. If you're testing a service
 you're responsible for, use `--dry-run` first to confirm the payload shape,
 then run against a staging instance, not production.
-```
