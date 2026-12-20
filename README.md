@@ -282,7 +282,7 @@ Threshold is empirically **~7,200** levels. At 10,000, corruption is reliable.
 - 🆔 CVE Record: https://www.cve.org/CVERecord?id=CVE-2026-143945
 - 🔧 V8 Fix Commit: `c00d450dc6098c50b94569ec8ae8a5c0ca77cb7f`
 - ⬇️ Fixed Build: https://nodejs.org/dist/v26.15.1/
-- - 🧭 **Original inspiration / reference PoC**: https://github.com/badrelhouari/cve-2026-143945
+- 🧭 **Original inspiration / reference PoC**: https://github.com/badrelhouari/cve-2026-143945
 
 ---
 
